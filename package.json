@@ -1,0 +1,12 @@
+{
+  "name": "challenge-er-triage-min-heap",
+  "version": "1.0.0",
+  "description": "Implement a min-heap priority triage queue for an ER system",
+  "main": "triage.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
